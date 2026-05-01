@@ -1,10 +1,7 @@
+import Frontend from "../templates/Frontend";
 
 function Main() {
-  return (
-        <div>
-          Teste
-        </div>
-  )
+  return <Frontend>Template</Frontend>;
 }
 
-export default Main
+export default Main;

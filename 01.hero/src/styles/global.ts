@@ -1,4 +1,4 @@
-import {createGlobalStyle} from 'styled-components'
+import { createGlobalStyle } from "styled-components";
 
 const globalStyle = createGlobalStyle`
   *{
@@ -8,8 +8,12 @@ const globalStyle = createGlobalStyle`
     outline: noe;
   }
 
-  html, body{
+  html, body, #root{
     height: 100%; //tela toda
+  }
+
+  body{
+    background-color: #F8DFFF;
   }
 
   button{
@@ -20,5 +24,5 @@ const globalStyle = createGlobalStyle`
   a{
     text-decoration: none;
   }
-`
+`;
 export default globalStyle;
